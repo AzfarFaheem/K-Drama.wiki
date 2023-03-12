@@ -1,4 +1,5 @@
 [bollywood movies, Hollywood Movies, Web Series, Filmyzilla, Filmygod, Fzmovies, 9Xmovies, Latest Full Movie](https://www.khatrimaza.in.net)
+![Khatrimaza](https://khatrimaza.vodka/wp-content/uploads/2020/10/New-Khatrimaza-1-2-1.png)
 
 Khatrimaza is a well-known website for downloading movies. It offers a wide variety of movies, including Bollywood, Hollywood, and South Indian films. The website has a simple and user-friendly interface, making it easy for users to search for and download their desired movies. However, downloading movies from [khatrimaza](https://khatrimaza.in.net) can be risky as it is an illegal website. In this article, I will tell you about the risks and alternatives to downloading movies from Khatrimaza.
 
